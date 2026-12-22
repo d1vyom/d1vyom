@@ -68,7 +68,7 @@ Building backend systems, developer tools, and AI agents.
 | Infra & AI | Technologies |
 | :--- | :--- |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,redis,supabase&theme=dark" height="30" alt="MySQL, MongoDB, PostgreSQL, Supabase" /> |
-| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=cloudflare,vercel,aws,kubernetes,docker,linux,git,github&theme=dark" height="30" alt="Cloudflare, Vercel, AWS, Kubernetes, Docker, Linux, Git, GitHub" /> |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=cloudflare,vercel,aws,docker,linux,git,github&theme=dark" height="30" alt="Cloudflare, Vercel, AWS, Docker, Linux, Git, GitHub" /> |
 | **AI & ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" height="30" alt="PyTorch, TensorFlow, OpenCV" /> |
 
 </td>
