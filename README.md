@@ -2,9 +2,9 @@
 
 # Hi, I'm Divyom Kumar 👋
 
-###  
+<!-- ### Software Engineer • GSoC '26 @ FOSSASIA • ICPC Asia West Regionalist '26 • Codeforces Expert -->
 
-Building backend systems, developer tools, and AI agents.
+<!-- Building backend systems, developer tools, and AI agents. -->
 
 **Open to Software Engineering roles**
 
