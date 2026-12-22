@@ -51,25 +51,25 @@ Building backend systems, developer tools, and AI agents.
 # 💻 Tech Stack:
 
 <!--Tools-->
-<div align="left">
+<div align="center">
 <table>
 <tr>
 <td valign="top">
 
 | Core Stack | Technologies |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,java,python,go,rust,js,ts&theme=dark" height="32" alt="C++, Java, Python, Go, Rust, JavaScript, TypeScript" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs&theme=dark" height="32" alt="HTML, CSS, Tailwind CSS, React, Next.js" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark" height="32" alt="Node.js, Express, Django, FastAPI" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,java,python,go,rust,js,ts&theme=dark" height="30" alt="C++, Java, Python, Go, Rust, JavaScript, TypeScript" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs&theme=dark" height="30" alt="HTML, CSS, Tailwind CSS, React, Next.js" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark" height="30" alt="Node.js, Express, Django, FastAPI" /> |
 
 </td>
 <td valign="top">
 
 | Infra & AI | Technologies |
 | :--- | :--- |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,redis,supabase&theme=dark" height="32" alt="MySQL, MongoDB, PostgreSQL, Supabase" /> |
-| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=cloudflare,vercel,aws,kubernetes,docker,linux,git,github&theme=dark" height="32" alt="Cloudflare, Vercel, AWS, Kubernetes, Docker, Linux, Git, GitHub" /> |
-| **AI & ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" height="32" alt="PyTorch, TensorFlow, OpenCV" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,redis,supabase&theme=dark" height="30" alt="MySQL, MongoDB, PostgreSQL, Supabase" /> |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=cloudflare,vercel,aws,kubernetes,docker,linux,git,github&theme=dark" height="30" alt="Cloudflare, Vercel, AWS, Kubernetes, Docker, Linux, Git, GitHub" /> |
+| **AI & ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" height="30" alt="PyTorch, TensorFlow, OpenCV" /> |
 
 </td>
 </tr>
