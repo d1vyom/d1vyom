@@ -18,25 +18,17 @@ Building backend systems, developer tools, and AI agents.
 
 </div>
 
-<!-- About 
-# 👤 About Me:
+<!-- About -->
+## 👤 About Me:
 
-- Software Developer @ **FOSSASIA** and **KalamDB**, with **1 year of experience** shipping production code
-- **Google Summer of Code 2026** @ **FOSSASIA**, working on **Visdom**, created by **Facebook AI Research (FAIR)**
-- **ICPC Asia West Regionalist 2026**
-- **150+ merged pull requests** and **85,000+ lines added** to open-source projects used in **production**
-- **Codeforces Expert** (1694), with a best finish of **Rank 148** in Round 1131 (Div. 3) and **2000+ DSA problems** solved
-- Comfortable with **Distributed Systems**, **System Design**, and **Low-Level Design**, from storage to event-driven services
-- Strong interest in **Systems Engineering**, **Operating Systems**, and **Computer Networking**
-- **AI agents:** multi-agent orchestration, tool calling, MCP, and evals
-- **3× NDA SSB Finalist** and **All India Rank 2000** in the IISER Aptitude Test 2024
-- B.Sc. Computer Science @ **BITS Pilani** (2025 - 2028)
-- Previously Civil Engineering @ **NIT Jalandhar** (2024 - 2025), through JEE Main 2024
--->
-
+- *Contributor* @google | Maintainer @SWoC'27 & @ECWoC'27
+- *Building BreakLab*, an open-source playground for debugging JavaScript mini-apps in your browser
+- *LeetCode Knight* and *500+ DSA problems* solved
+- *Interested* in backend engineering, distributed systems, developer tools, and AI systems
+- *Preparing* for Software Engineering internships through DSA, System Design, and CS Fundamentals
 
 <!-- Snake 
-# 🐍 Contribution Activity:
+## 🐍 Contribution Activity:
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/github-contribution-grid-snake-dark.svg">
@@ -47,10 +39,10 @@ Building backend systems, developer tools, and AI agents.
 -->
 
 
-# 💻 Tech Stack:
+## 💻 Tech Stack:
 
 <!--Tools-->
-<div align="center">
+<div align="left">
 <table>
 <tr>
 <td valign="top">
@@ -78,7 +70,7 @@ Building backend systems, developer tools, and AI agents.
 
 
 <!-- Socials 
-# 🌐 Connect With Me:
+## 🌐 Connect With Me:
 <div align="center">
   <a href="https://github.com/d1vyom">
     <img src="https://skillicons.dev/icons?i=github" width="48" />
