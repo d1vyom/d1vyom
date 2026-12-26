@@ -22,10 +22,10 @@ Building backend systems, developer tools, and AI agents.
 ## 👤 About Me:
 
 - *Contributor* @google @fossasia | *Maintainer* @SWoC'27 & @ECWoC'27
-- *Building BreakLab*, an open-source playground for debugging JavaScript mini-apps in your browser
-- *LeetCode Knight* and *500+ DSA problems* solved
-- *Interested* in backend engineering, distributed systems, developer tools, and AI systems
-- *Preparing* for Software Engineering internships through DSA, System Design, and CS Fundamentals
+- *Building BreakLab*, an open-source playground for debugging JavaScript mini-apps in your browser.
+- *LeetCode Knight* and *500+ DSA problems* solved.
+- *Interested* in backend engineering, distributed systems, developer tools, and AI systems.
+- *Preparing* for Software Engineering internships through DSA, System Design, and CS Fundamentals.
 
 <!-- Snake 
 ## 🐍 Contribution Activity:
