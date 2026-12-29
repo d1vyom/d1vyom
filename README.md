@@ -50,7 +50,7 @@ Building backend systems, developer tools, and AI agents.
 | Core Stack | Technologies |
 | :--- | :--- |
 | **Languages** | <img src="https://skillicons.dev/icons?i=cpp,java,python,go,rust,js,ts&theme=dark" height="30" alt="C++, Java, Python, Go, Rust, JavaScript, TypeScript" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nextjs&theme=dark" height="30" alt="HTML, CSS, Tailwind CSS, React, Next.js" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,vuejs,nextjs&theme=dark" height="30" alt="HTML, CSS, Tailwind CSS, React, Vue.js, Next.js" /> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark" height="30" alt="Node.js, Express, Django, FastAPI" /> |
 
 </td>
